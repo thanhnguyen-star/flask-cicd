@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>Hello from Flask CI/CD!</h1><p>Deploy tu dong len Render thanh cong.</p>"
+    return "<h1>Hello from Flask CI/CD! OK lun íiii</h1><p>Deploy tu dong len Render thanh cong.</p>"
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
